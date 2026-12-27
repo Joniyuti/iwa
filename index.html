@@ -15,7 +15,7 @@ window.wasmBindings = bindings;
 let wasm;
 try {
 
-    wasm = await init({ module_or_path: './rock-view-dd5837f74d5659f0_bg.wasm' });
+    wasm = await init({ module_or_path: './rock-view-57f58a4999ad59b7_bg.wasm' });
 } catch (error) {
     dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
     throw error;
@@ -539,7 +539,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       line-height: 1.5;
     }
   </style>
-<link rel="modulepreload" href="./rock-view-525217058fd3cfcd.js" crossorigin="anonymous" integrity="sha384-9FGihQghv8fA2BQRyropge1RTNxea1pEGPzTA3XJDCRxcW0eKg2bYP2NcHMOLf6y"><link rel="preload" href="./rock-view-dd5837f74d5659f0_bg.wasm" crossorigin="anonymous" integrity="sha384-H8pP4dW/ps2q13OhMiULDfiQqalSt/1WuFv+J/7/ZNtJi38Sbp3HjvsgzCX3EgZ/" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./rock-view-525217058fd3cfcd.js" crossorigin="anonymous" integrity="sha384-9FGihQghv8fA2BQRyropge1RTNxea1pEGPzTA3XJDCRxcW0eKg2bYP2NcHMOLf6y"><link rel="preload" href="./rock-view-57f58a4999ad59b7_bg.wasm" crossorigin="anonymous" integrity="sha384-rjuW+Ns5Bd2FDBYog3VDFAVA7Rk2NOLp+y1DnIyd5GgLSOdEv29zAG6VsbXCfUay" as="fetch" type="application/wasm"></head>
 <body>
   <div id="stage">
     <canvas id="game-canvas" width="1080" height="1920"></canvas>
